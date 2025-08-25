@@ -34,7 +34,6 @@ header.on .innerHeader .logo a img:nth-child(2) {opacity: 1; transition: all 0.5
 
 /* gnb */
 .gnb {padding: 70px 100px; height:100vh; background: #000; color: #666; z-index: 200; position: absolute; right: -100%; top: 0; box-sizing: border-box; transition: all 0.8s;}
-
 .gnb.on {right: 0; transition: all 0.8s;}
 .gnb .close {font-size: 40px; color: #fff; float: right; display: block;}
 .gnb ul {float: left; margin-right: 200px;}

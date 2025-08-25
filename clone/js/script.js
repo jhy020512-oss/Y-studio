@@ -15,9 +15,6 @@ $(function() {
 	});
 });
 
-
-
-
 //fixHeader
 var scrollTop = 0;
 scrollTop = $(document).scrollTop();
@@ -45,8 +42,6 @@ $(function() {
 	});    
 }); 	
 
-
-
 //상단이동 부드럽게
 $(function() {            
     $('.goTop').on('click', function() {
@@ -55,10 +50,6 @@ $(function() {
         $('html, body').animate( { scrollTop : (top) }, 2000 );  
     });     
 });  
-
-
-
-
 
 //.top-visual 이미지슬라이드
     $(function() {
